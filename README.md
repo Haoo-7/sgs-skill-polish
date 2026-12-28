@@ -2,11 +2,7 @@
   <img src="./assets/readme/hero.svg" width="100%" alt="sgs-skill-polish：依据《三国杀官方规则集》，把白话三国杀 DIY 技能描述落成无歧义、可结算、官方风格的描述；右侧样本卡以官方模板〖制衡〗为例，标注出时机、消耗、效果">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v1.2.0-047857?style=flat&labelColor=454545" alt="版本: v1.2.0"> <img src="https://img.shields.io/badge/%E9%80%82%E7%94%A8%E6%B8%B8%E6%88%8F-%E4%B8%89%E5%9B%BD%E6%9D%80%20DIY%20%E6%AD%A6%E5%B0%86-be123c?style=flat&labelColor=454545" alt="适用游戏: 三国杀 DIY 武将"> <img src="https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-Agent%20Skill-0e7490?style=flat&labelColor=454545" alt="类型: Agent Skill">
-  <br>
-  <img src="https://img.shields.io/badge/%E8%A7%84%E5%88%99%E4%BE%9D%E6%8D%AE-%E5%AE%98%E6%96%B9%E8%A7%84%E5%88%99%E9%9B%86%20V2.2%20%2B%20V1.0-be123c?style=flat&labelColor=454545" alt="规则依据: 官方规则集 V2.2 + V1.0"> <img src="https://img.shields.io/badge/%E6%8B%86%E8%A7%A3%E6%96%B9%E6%B3%95-%E5%85%AD%E8%A6%81%E7%B4%A0%E6%8B%86%E8%A7%A3-0e7490?style=flat&labelColor=454545" alt="拆解方法: 六要素拆解"> <img src="https://img.shields.io/badge/%E5%B7%A5%E4%BD%9C%E6%A8%A1%E5%BC%8F-%E8%B5%B7%E8%8D%89%20%7C%20%E6%94%B9%E5%86%99%20%7C%20%E5%AE%A1%E6%9F%A5-4d7c0f?style=flat&labelColor=454545" alt="工作模式: 起草 | 改写 | 审查">
-</p>
+<p align="center"><a href="https://github.com/Haoo-7/sgs-skill-polish/blob/main/SKILL.md"><img src="https://img.shields.io/badge/version-v1.2.0-047857?style=flat&labelColor=454545" alt="version"></a> <img src="https://img.shields.io/badge/game-%E4%B8%89%E5%9B%BD%E6%9D%80-be123c?style=flat&labelColor=454545" alt="game"> <img src="https://img.shields.io/badge/rules-V2.2-1d4ed8?style=flat&labelColor=454545" alt="rules"> <img src="https://img.shields.io/badge/mode-%E8%B5%B7%E8%8D%89%20%C2%B7%20%E6%94%B9%E5%86%99%20%C2%B7%20%E5%AE%A1%E6%9F%A5-4d7c0f?style=flat&labelColor=454545" alt="mode"></p>
 
 依据《三国杀官方规则集》(凌天翼)优化三国杀 DIY 武将技能描述的 Agent Skill:让 Agent 把白话技能落成**无歧义、可结算、官方风格**的描述,而不是"看起来像那么回事"的改写。
 
